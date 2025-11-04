@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Blocked</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .blocked-container {
+            background: white;
+            border-radius: 15px;
+            padding: 50px;
+            max-width: 600px;
+            text-align: center;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        .icon {
+            font-size: 80px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            color: #333;
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .blocked-site {
+            color: #e74c3c;
+            font-weight: 600;
+            font-size: 24px;
+            margin: 20px 0;
+            word-break: break-all;
+        }
+
+        .message {
+            color: #666;
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        .time-info {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .time-remaining {
+            font-size: 36px;
+            font-weight: 700;
+            color: #667eea;
+            margin: 10px 0;
+        }
+
+        .permanent-message {
+            font-size: 24px;
+            font-weight: 700;
+            color: #e74c3c;
+            margin: 10px 0;
+        }
+
+        .time-label {
+            color: #888;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn {
+            padding: 15px 30px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+            margin: 10px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-secondary {
+            background: #6c757d;
+            color: white;
+        }
+
+        .btn-secondary:hover {
+            background: #5a6268;
+            transform: translateY(-2px);
+        }
+
+        .actions {
+            margin-top: 30px;
+        }
+
+        .quote {
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 1px solid #eee;
+            font-style: italic;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+    <div class="blocked-container">
+        <div class="icon">🚫</div>
+        <h1>This Website is Blocked</h1>
+        
+        <div class="blocked-site" id="blockedSite">Loading...</div>
+        
+        <div class="message">
+            You have blocked this website to help you stay focused and productive.
+        </div>
+        
+        <div class="time-info" id="timeInfo">
+            <div class="time-label">Time Remaining</div>
+            <div class="time-remaining" id="timeRemaining">--:--:--</div>
+        </div>
+        
+        <div class="actions">
+            <button class="btn btn-primary" id="unblockBtn">Unblock Now</button>
+            <button class="btn btn-secondary" id="goBackBtn">Go Back</button>
+        </div>
+        
+        <div class="quote">
+            "The key is not to prioritize what's on your schedule, but to schedule your priorities." - Stephen Covey
+        </div>
+    </div>
+    
+    <script src="blocked.js"></script>
+</body>
+</html>
